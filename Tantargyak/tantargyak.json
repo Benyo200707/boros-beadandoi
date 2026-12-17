@@ -1,0 +1,105 @@
+{
+  "tantargyak": [
+    {
+      "id": "1",
+      "tantargy": "Matematika",
+      "tanar": "Kovács István"
+    },
+    {
+      "id": "2",
+      "tantargy": "Magyar nyelv és irodalom",
+      "tanar": "Nagy Éva"
+    },
+    {
+      "id": "3",
+      "tantargy": "Történelem",
+      "tanar": "Szabó Péter"
+    },
+    {
+      "id": "4",
+      "tantargy": "Fizika",
+      "tanar": "Tóth Gábor"
+    },
+    {
+      "id": "5",
+      "tantargy": "Kémia",
+      "tanar": "Kiss Mária"
+    },
+    {
+      "id": "6",
+      "tantargy": "Biológia",
+      "tanar": "Molnár Zsuzsanna"
+    },
+    {
+      "id": "7",
+      "tantargy": "Földrajz",
+      "tanar": "Varga András"
+    },
+    {
+      "id": "8",
+      "tantargy": "Informatika",
+      "tanar": "Horváth Sándor"
+    },
+    {
+      "id": "9",
+      "tantargy": "Angol nyelv",
+      "tanar": "Balogh Krisztina"
+    },
+    {
+      "id": "10",
+      "tantargy": "Német nyelv",
+      "tanar": "Fekete Ádám"
+    },
+    {
+      "id": "11",
+      "tantargy": "Testnevelés",
+      "tanar": "Papp László"
+    },
+    {
+      "id": "12",
+      "tantargy": "Ének-zene",
+      "tanar": "Takács Judit"
+    },
+    {
+      "id": "13",
+      "tantargy": "Rajz és vizuális kultúra",
+      "tanar": "Oláh Anikó"
+    },
+    {
+      "id": "14",
+      "tantargy": "Technika és tervezés",
+      "tanar": "Mészáros Róbert"
+    },
+    {
+      "id": "15",
+      "tantargy": "Etika",
+      "tanar": "Simon Zoltán"
+    },
+    {
+      "id": "16",
+      "tantargy": "Osztályfőnöki",
+      "tanar": "Juhász Márta"
+    },
+    {
+      "id": "17",
+      "tantargy": "Gazdasági ismeretek",
+      "tanar": "Lakatos Tamás"
+    },
+    {
+      "id": "18",
+      "tantargy": "Programozási alapok",
+      "tanar": "Szilágyi Gergely"
+    },
+    {
+      "id": "19",
+      "tantargy": "Hálózati alapismeretek",
+      "tanar": "Kerekes Attila"
+    },
+    {
+      "tantargy": "Fizika",
+      "tanar": "Valami tanar",
+      "id": "3L-i-t7NoI8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
